@@ -21,16 +21,36 @@ everything on your device.
   notification. Only your device shows it.
 - **Importing (iPhone).** "Import recordings" copies the files you pick in
   the Files app into the app's folder, on your device.
+- **Markers and transcripts (iPhone).** Transcripts are made on your iPhone
+  by Apple's speech recognition (iOS 26 or later): the recording is not
+  sent anywhere. The first time, iOS may download Apple's speech model for
+  your language from Apple. Markers and transcripts are kept in the app's
+  private storage on your device (not in the recordings folder), each with
+  the name, size and length of its recording, and go when the recording is
+  deleted for good. Like the recordings, they are part of iCloud and
+  computer backups. Otherwise a transcript leaves the device only when you
+  share or copy it yourself.
+- **Voice Recorder Pro (iPhone).** The optional purchase is made and
+  restored through Apple's App Store, which handles the payment and your
+  Apple Account under Apple's own privacy policy. The app only learns from
+  Apple whether Pro is unlocked, and remembers that on your device. Neither
+  the app nor the developer sees your payment or account details.
 - **No data collection.** The app has no accounts, analytics, advertising or
-  tracking. It sends nothing to the developer or to third parties. On your
-  device it stores your settings (recording type and quality, the chosen
-  folder, sort order, playback speed, the other switches, and the last
-  recording) and, to show the list quickly, the names of your recordings
-  with the dates and lengths it read from them. Your phone's own backup
-  (Google or iCloud), if you use it, may include the settings; the names,
-  dates and lengths are left out of it.
-- **Links.** "Rate 5 stars" (Android) and "Rate this app" (iPhone) open the
-  app's page in Google Play or the App Store. Those stores' own privacy
+  tracking. It sends nothing to the developer or to third parties; on
+  iPhone it goes online only through Apple, for Voice Recorder Pro and the
+  speech model (above). On your device it stores your settings (recording
+  type and quality, the chosen folder, sort order, playback speed, the
+  other switches, the last recording and, on iPhone, whether Pro is
+  unlocked, whether the free transcript is used and when to show its offer
+  cards) and, to show the list quickly, the names of your recordings with
+  the dates and lengths it read from them. Your phone's own backup (Google
+  or iCloud), if you use it, may include the settings; this list of names,
+  dates and lengths is left out of it (markers and transcripts are not:
+  see above).
+- **Links.** "Rate 5 stars" (Android), and "Rate this app" and the
+  "Enjoying Voice Recorder?" card (iPhone), open the app's page in Google
+  Play or the App Store. The "More from Sable Creek" rows (iPhone) open the
+  developer's other apps in the App Store. Those stores' own privacy
   policies apply there.
 
 Questions about this policy: use the developer contact address shown on the
