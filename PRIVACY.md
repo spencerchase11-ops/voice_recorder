@@ -1,7 +1,9 @@
 # Privacy policy
 
-*Voice Recorder* records audio only when you tap the record button, and it keeps
-everything on your device.
+*Voice Recorder* records audio only when you start a recording: with the record
+button or Record on the app's Home Screen icon, or on iPhone with the Record
+button in Control Center, on the Lock Screen or on the Action button, or
+through Siri or Shortcuts. It keeps everything on your device.
 
 - **Microphone.** The app uses the microphone only while you are recording.
   On Android, a notification is shown for as long as a recording is running.
@@ -20,7 +22,9 @@ everything on your device.
   on, its name is shown on the lock screen and, on Android, in a
   notification. Only your device shows it.
 - **Importing (iPhone).** "Import recordings" copies the files you pick in
-  the Files app into the app's folder, on your device.
+  the Files app into the app's folder, on your device. So does opening an
+  audio file from another app with Voice Recorder; that app's own file stays
+  as it was.
 - **Markers and transcripts (iPhone).** Transcripts are made on your iPhone
   by Apple's speech recognition (iOS 26 or later): the recording is not
   sent anywhere. The first time, iOS may download Apple's speech model for
@@ -41,12 +45,12 @@ everything on your device.
   speech model (above). On your device it stores your settings (recording
   type and quality, the chosen folder, sort order, playback speed, the
   other switches, the last recording and, on iPhone, whether Pro is
-  unlocked, whether the free transcript is used and when to show its offer
-  cards) and, to show the list quickly, the names of your recordings with
-  the dates and lengths it read from them. Your phone's own backup (Google
-  or iCloud), if you use it, may include the settings; this list of names,
-  dates and lengths is left out of it (markers and transcripts are not:
-  see above).
+  unlocked, whether the free transcript and the free MP3 copy are used and
+  when to show its offer cards) and, to show the list quickly, the names of
+  your recordings with the dates and lengths it read from them. Your phone's
+  own backup (Google or iCloud), if you use it, may include the settings;
+  this list of names, dates and lengths is left out of it (markers and
+  transcripts are not: see above).
 - **Links.** "Rate 5 stars" (Android), and "Rate this app" and the
   "Enjoying Voice Recorder?" card (iPhone), open the app's page in Google
   Play or the App Store. The "More from Sable Creek" rows (iPhone) open the
