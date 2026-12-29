@@ -46,15 +46,17 @@ through Siri or Shortcuts. It keeps everything on your device.
   speech model (above). On your device it stores your settings (recording
   type and quality, the chosen folder, sort order, playback speed, the
   other switches, the last recording and, on iPhone, whether Pro is
-  unlocked, whether the free transcript and the free MP3 copy are used and
-  when to show its offer cards) and, to show the list quickly, the names of
+  unlocked, whether the free transcript and the free MP3 copy are used,
+  when to show its offer cards and when it last asked for a rating) and, to show the list quickly, the names of
   your recordings with the dates and lengths it read from them. Your phone's
   own backup (Google or iCloud), if you use it, may include the settings;
   this list of names, dates and lengths is left out of it (markers and
   transcripts are not: see above).
 - **Links.** "Rate 5 stars" (Android), and "Rate this app" and the
   "Enjoying Voice Recorder?" card (iPhone), open the app's page in Google
-  Play or the App Store. The "More from Sable Creek" rows (iPhone) open the
+  Play or the App Store. Now and then the app asks iOS to show Apple's own
+  rating sheet (iPhone): a rating given there goes to Apple, and the app
+  doesn't learn whether or how you rated. The "More from Sable Creek" rows (iPhone) open the
   developer's other apps in the App Store. Those stores' own privacy
   policies apply there.
 
