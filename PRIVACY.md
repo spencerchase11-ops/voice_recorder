@@ -19,8 +19,9 @@ through Siri or Shortcuts. It keeps everything on your device.
   them for good. If you uninstall the app before that, they stay in the
   folder, hidden; empty Recently deleted first to remove them.
 - **Playback controls.** While a recording plays with "Lock screen controls"
-  on, its name is shown on the lock screen and, on Android, in a
-  notification. Only your device shows it.
+  on, its name is shown on the lock screen and in Control Center (iPhone) or
+  in a notification (Android). If you play it through a car or a TV, its
+  screen may show the name too.
 - **Importing (iPhone).** "Import recordings" copies the files you pick in
   the Files app into the app's folder, on your device. So does opening an
   audio file from another app with Voice Recorder; that app's own file stays
