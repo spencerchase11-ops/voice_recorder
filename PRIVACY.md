@@ -16,7 +16,8 @@ through Siri or Shortcuts. It keeps everything on your device.
   left out).
 - **Deleted recordings** stay on your device, hidden in the recordings
   folder, for 30 days (Settings → Recently deleted), then the app deletes
-  them for good. If you uninstall the app before that, they stay in the
+  them for good (if you hadn't opened the app for over a week, 7 days after
+  you open it again). If you uninstall the app before that, they stay in the
   folder, hidden; empty Recently deleted first to remove them.
 - **Playback controls.** While a recording plays with "Lock screen controls"
   on, its name is shown on the lock screen and in Control Center (iPhone) or
